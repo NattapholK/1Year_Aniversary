@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our 1st Anniversary</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- ================================== -->
+    <!--          Intro Screen              -->
+    <!-- ================================== -->
+    <div id="intro-container">
+
+        <!-- Background Decorations -->
+        <div class="intro-background-decor">
+            <img src="https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExMTJ5YWp2cnRocmxpZG1mM2RnZmM0MjZxZ2Rmb29wdWNsMnMxeXgweiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/RSk4bOw2ptIkAcVxK2/giphy.gif" class="decor-item item-1" alt="decor-gif-1">
+            <img src="image/IMG_4225 2.jpeg" class="decor-item item-2" alt="decor-img-1">
+            <img src="image/IMG_5985.jpeg" class="decor-item item-3" alt="decor-gif-2">
+            <img src="image/IMG_4035.jpg" class="decor-item item-4" alt="decor-img-2">
+            <img src="image/FF1E8147-3DCF-42A8-B662-23F00212FED5.JPG" class="decor-item item-5" alt="decor-img-3">
+        </div>
+
+        <!-- Foreground Content Box -->
+        <div class="intro-box">
+            <div id="intro-heart" class="heart-pulse"></div>
+            <h1>เราคบกันมา 1 ปีแล้วนะเว้ยยย</h1>
+            <p>รักลีโอได้ละ😩</p>
+            <div class="intro-buttons">
+                <button id="yes-btn">กดตรงนี้ครับพี่</button>
+                <button id="no-btn">🧡💚</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ================================== -->
+    <!--           Login Screen             -->
+    <!-- ================================== -->
+    <div id="login-container" class="hidden">
+        <div class="login-box">
+            <h1>1st Year Anniversary💕</h1>
+            <p>ใส่รหัสผ่านก่อนๆ</p>
+            <input type="password" id="password-input" placeholder="Password">
+            <div id="error-message" class="hidden">มั่วๆเอาใหม่</div>
+            <div class="login-buttons">
+                <button onclick="checkPassword()">Enter</button>
+                <button class="hint-btn" onclick="showHint()">คำใบ้</button>
+            </div>
+            <div id="hint-text" class="hidden">
+                <p>คำใบ้: วันครบรอบเราไงจ๊ะ</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- ================================== -->
+    <!--       Main Content (The Book)      -->
+    <!-- ================================== -->
+    <div id="main-content" class="hidden">
+
+        <!-- Corner Decorations -->
+        <div class="corner-decorations">
+            <img src="image/IMG_1235.gif" class="corner-item corner-tl" alt="decoration">
+            <img src="image/IMG_5157.JPG" class="corner-item corner-tr" alt="decoration">
+            <img src="image/IMG_4578.jpg" class="corner-item corner-bl" alt="decoration">
+            <img src="image/2b353c1da5cc4789a44f791a153946b0.gif" class="corner-item corner-br" alt="decoration">
+        </div>
+
+        <!-- The Book Container -->
+        <div class="book-container">
+            <button id="prev-btn">◀</button>
+
+            <div id="book" class="book">
+
+                <!-- Paper 1 (Cover + Page 1) -->
+                <div id="p1" class="paper">
+                    <div class="front">
+                        <div id="cover" class="front-content">
+                            <div class="heart"></div>
+                            <h2>First Year</h2>
+                            <p>กดเปิดๆ😆</p>
+                        </div>
+                    </div>
+                    <div class="back">
+                        <div class="back-content">
+                            <h3>หน้าที่ 1</h3>
+                            <img src="image/F3B1B8F1-08C1-4C2C-BA2F-3A763ACA72DF.JPG" alt="Page 1">
+                            <p class="caption">วันนี้เราเจอกันวันแรก เค้าเขินมากเลยเจอสาวอเมซอนที่สวยที่สุดในประเทศไทย🫣</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Paper 2 (Page 2 + Page 3) -->
+                <div id="p2" class="paper">
+                    <div class="front">
+                        <div class="front-content">
+                            <h3>หน้าที่ 2</h3>
+                            <img src="image/62163E55-3E7C-4AD1-9A81-F7C3D8629F23.JPG"Page 2">
+                            <p class="caption">เสื้อผู้ชายที่ไหนซื้อให้ว้าเนี่ยค่ตสวยย😩</p>
+                        </div>
+                    </div>
+                    <div class="back">
+                        <div class="back-content">
+                            <h3>หน้าที่ 3</h3>
+                            <img src="image/IMG_5152.jpg" alt="Page 3">
+                            <p class="caption">ถ่ายรูปกับหัวหน้าตัวกลมม🥰</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Paper 3 (Page 4 + Page 5) -->
+                <div id="p3" class="paper">
+                    <div class="front">
+                        <div class="front-content">
+                            <h3>หน้าที่ 4</h3>
+                            <img src="image/IMG_4237.jpeg" alt="Page 4">
+                            <p class="caption">"พาไปอ้วนที่บรรทัดทอง อยากไปอีกมะไหร่จะมาหาาา"</p>
+                        </div>
+                    </div>
+                    <div class="back">
+                        <div class="back-content">
+                            <h3>หน้าที่ 5</h3>
+                            <img src="image/IMG_6077.jpg" alt="Page 5">
+                            <p class="caption">อันนี้เป็นเค้กวันเกิดที่เค้าได้ครั้งแรกในรูป 12 ปี เค้าเกือบร้องไห้แต่มีกล้องต้องแอ็คไว้ก่อน🥹 </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Paper 4 (Page 6 + Back Cover) -->
+                <div id="p4" class="paper">
+                    <div class="front">
+                        <div class="front-content">
+                            <h3>หน้าที่ 6</h3>
+                            <img src="image/70711D8D-95DA-429C-B900-DF8D0A68C78C.JPG" alt="Page 6">
+                            <p class="caption">ลูกชายสุดที่รักของมิ๊แพรวา</p>
+                        </div>
+                    </div>
+                    <div class="back">
+                        <div id="cover-back" class="back-content">
+                            <h2>ขอบคุณนะค้าบบ</h2>
+                            <img src="image/IMG_2821.jpeg" alt="Page 5">
+                            <p>ถึงที่ผ่านๆมาเค้าจะดื้อบ้างไม่ค่อยฟังเธอบ้าง เค้่าผิดไปเค้าจะเป็นลีโอเวอร์ชั่นที่ดีที่สุดให้เธอน้า🥺</p>
+                            <p>ลีโอกับซาโบรักเธอที่สุดในโลกเลยนะครับ🥺</p>
+                             
+                        </div>
+                    </div>
+                </div>
+                
+            </div>
+
+            <button id="next-btn">▶</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
